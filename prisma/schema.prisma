@@ -3,7 +3,7 @@ generator client {
   provider = "prisma-client-js"
 }
 
-// データベース接続情報を .env から取得
+// データベース接続情報は prisma.config.ts で管理
 datasource db {
   provider = "postgresql"
 }
